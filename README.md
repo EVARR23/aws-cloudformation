@@ -1,73 +1,72 @@
-# AWS-CRIANDO-STACKS-NO-CLOUDFORMATION
+# AWS - Criando Stacks no CloudFormation
 
 ---
 
 <p align="justify">
-📚 CONTEÚDO PROGRAMÁTICO
+📚 **Conteúdo Programático**
 </p>
 
 <p align="justify">
-➡️ DENTRO DO MÓDULO DE GERENCIAMENTO E GOVERNANÇA NA AWS, ESTUDAMOS:
+➡️ Dentro do módulo de Gerenciamento e Governança na AWS, estudamos:
 </p>
 
 <p align="justify">
-CLOUDWATCH → MONITORAMENTO E MÉTRICAS.  
-CLOUDTRAIL → AUDITORIA E LOGS DE AÇÕES.  
-CLOUDFORMATION → AUTOMAÇÃO DE CRIAÇÃO DE RECURSOS.  
-IAM (IDENTITY AND ACCESS MANAGEMENT) → GERENCIAMENTO DE IDENTIDADES.  
-POLICIES E ROLES → CONTROLE DE PERMISSÕES.  
-WELL-ARCHITECTED FRAMEWORK → BOAS PRÁTICAS DE ARQUITETURA.  
-CAF (CLOUD ADOPTION FRAMEWORK) → ESTRATÉGIA DE ADOÇÃO DA NUVEM.
-</p>
-
----
-
-<p align="justify">
-⚡ O QUE É O AWS CLOUDFORMATION
-</p>
-
-<p align="justify">
-É UM PROCESSO QUE AUXILIA NA AUTOMAÇÃO DE CRIAÇÃO DE RECURSOS NA AWS POR MEIO DE TEMPLATES JSON OU YAML, ONDE CONSEGUIMOS VERSIONAR ESTES TEMPLATES.  
-COM ELE, PODEMOS CRIAR DESDE UM RECURSO SIMPLES COMO UM EC2 ATÉ UMA ARQUITETURA ROBUSTA COM VÁRIOS RECURSOS.
+CloudWatch → monitoramento e métricas.  
+CloudTrail → auditoria e logs de ações.  
+CloudFormation → automação de criação de recursos.  
+IAM (Identity and Access Management) → gerenciamento de identidades.  
+Policies e Roles → controle de permissões.  
+Well-Architected Framework → boas práticas de arquitetura.  
+CAF (Cloud Adoption Framework) → estratégia de adoção da nuvem.
 </p>
 
 ---
 
 <p align="justify">
-⚡ SIMPLIFICAR O GERENCIAMENTO DE INFRAESTRUTURA
+⚡ **O que é o AWS CloudFormation**
 </p>
 
 <p align="justify">
-PARA UMA APLICAÇÃO WEB ESCALÁVEL QUE TAMBÉM INCLUI UM BANCO DE DADOS DE BACKEND, É POSSÍVEL USAR UM GRUPO DO AUTO SCALING, UM BALANCEADOR DE CARGA DO ELASTIC LOAD BALANCING E UMA INSTÂNCIA DE BANCO DE DADOS DO AMAZON RELATIONAL DATABASE SERVICE.  
-É POSSÍVEL UTILIZAR CADA SERVIÇO INDIVIDUAL PARA PROVISIONAR ESSES RECURSOS E, DEPOIS DE CRIAR OS RECURSOS, CONFIGURÁ-LOS PARA TRABALHAREM EM CONJUNTO. TODAS ESSAS TAREFAS PODEM ADICIONAR COMPLEXIDADE E TEMPO ANTES QUE SEJA POSSÍVEL CONFIGURAR E EXECUTAR O APLICATIVO.
-</p>
-
-<p align="justify">
-EM VEZ DISSO, É POSSÍVEL CRIAR OU MODIFICAR UM MODELO DE CLOUDFORMATION EXISTENTE. UM MODELO DESCREVE TODOS OS SEUS RECURSOS E SUAS PROPRIEDADES. AO USAR ESSE MODELO PARA CRIAR UMA PILHA DO CLOUDFORMATION, O CLOUDFORMATION PROVISIONARÁ O GRUPO DO AUTO SCALING, O BALANCEADOR DE CARGA E O BANCO DE DADOS PARA VOCÊ.  
-DEPOIS QUE A PILHA FOR CRIADA COM ÊXITO, SEUS RECURSOS DA AWS ESTÃO EM FUNCIONAMENTO. É POSSÍVEL EXCLUIR A PILHA COM FACILIDADE, O QUE EXCLUI TODOS OS RECURSOS NA PILHA. AO USAR O CLOUDFORMATION, VOCÊ GERENCIA FACILMENTE UM CONJUNTO DE RECURSOS COMO UMA UNIDADE.
+É um processo que auxilia na automação de criação de recursos na AWS por meio de templates JSON ou YAML, permitindo versionamento desses templates.  
+Com ele, podemos criar desde um recurso simples como um EC2 até arquiteturas robustas com vários recursos.
 </p>
 
 ---
 
 <p align="justify">
-⚡ REPLICAR SUA INFRAESTRUTURA COM RAPIDEZ
+⚡ **Simplificar o gerenciamento de infraestrutura**
 </p>
 
 <p align="justify">
-SE O SEU APLICATIVO REQUER MAIS DISPONIBILIDADE, É POSSÍVEL REPLICÁ-LO EM VÁRIAS REGIÕES, DE FORMA QUE SE UMA REGIÃO SE TORNAR INDISPONÍVEL, OS USUÁRIOS AINDA POSSAM USAR O APLICATIVO EM OUTRAS REGIÕES.  
-O DESAFIO DA REPLICAÇÃO DO APLICATIVO É QUE TAMBÉM EXIGE QUE VOCÊ REPLIQUE SEUS RECURSOS. ALÉM DA NECESSIDADE DE REGISTRAR TODOS OS RECURSOS QUE O SEU APLICATIVO EXIGE, TAMBÉM É NECESSÁRIO PROVISIONAR E CONFIGURAR ESSES RECURSOS EM CADA REGIÃO.
+Para uma aplicação Web escalável que inclui um banco de dados de backend, é possível usar um grupo do Auto Scaling, um balanceador de carga do Elastic Load Balancing e uma instância de banco de dados do Amazon RDS.  
+Ao usar cada serviço individualmente, você precisaria configurar tudo manualmente, aumentando a complexidade e o tempo.  
+Com o CloudFormation, é possível criar ou modificar um template que descreve todos os recursos e suas propriedades, e a pilha cuidará de provisionar e configurar tudo automaticamente.  
+Além disso, você pode excluir a pilha facilmente, removendo todos os recursos relacionados.
 </p>
 
 ---
 
 <p align="justify">
-⚡ CONTROLAR E RASTREAR ALTERAÇÕES EM SUA INFRAESTRUTURA COM FACILIDADE
+⚡ **Replicar sua infraestrutura com rapidez**
 </p>
 
 <p align="justify">
-EM ALGUNS CASOS, VOCÊ PODE TER RECURSOS SUBJACENTES QUE DESEJA ATUALIZAR DE FORMA INCREMENTAL. POR EXEMPLO, É POSSÍVEL MUDAR PARA UM TIPO DE INSTÂNCIA COM MAIOR DESEMPENHO EM SUA CONFIGURAÇÃO DE EXECUÇÃO DO AUTO SCALING, DE MODO QUE SEJA POSSÍVEL REDUZIR O NÚMERO MÁXIMO DE INSTÂNCIAS NO SEU GRUPO DO AUTO SCALING.  
-SE OCORREREM PROBLEMAS APÓS A CONCLUSÃO DA ATUALIZAÇÃO, PODE SER NECESSÁRIO REVERTER SUA INFRAESTRUTURA PARA AS CONFIGURAÇÕES ORIGINAIS. PARA FAZER ISSO MANUALMENTE, ALÉM DA NECESSIDADE DE LEMBRAR QUAIS RECURSOS FORAM ALTERADOS, TAMBÉM É NECESSÁRIO SABER QUAIS ERAM AS CONFIGURAÇÕES ORIGINAIS.
+Se o seu aplicativo requer alta disponibilidade, é possível replicá-lo em várias regiões.  
+O desafio da replicação é que todos os recursos precisam ser replicados, provisionados e configurados em cada região. O CloudFormation facilita esse processo.
 </p>
+
+---
+
+<p align="justify">
+⚡ **Controlar e rastrear alterações em sua infraestrutura**
+</p>
+
+<p align="justify">
+É possível atualizar recursos de forma incremental, por exemplo, mudando o tipo de instância em um grupo de Auto Scaling.  
+Se houver problemas, você pode reverter facilmente para a configuração original, sem precisar lembrar manualmente todas as alterações.
+</p>
+
+---
 
 ➡️ Exemplo de arquivo **JSON** para criar buckets no **S3**:  
 
